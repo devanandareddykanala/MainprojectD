@@ -1,0 +1,25 @@
+{
+  "overview": "Premium multi-brand corporate portal for Develvyn Group LLP — a family farm estate in Galiveedu, Andhra Pradesh, with six business branches.",
+  "features": [
+    "Unified master navigation across all 6 brands",
+    "All 6 brand pages with themed heroes and real imagery",
+    "Live IST clock with open/closed status",
+    "Seasonal promo banner auto-detecting current month",
+    "Animated splash screen (once per session)",
+    "WhatsApp cart and ordering flow",
+    "Mobile bottom tab navigation",
+    "Full-width footer with contact details and legal links",
+    "PWA — installable and offline-capable"
+  ],
+  "category": "corporate-portal",
+  "tags": [
+    "multi-brand",
+    "farm-estate",
+    "family-business",
+    "andhra-pradesh",
+    "whatsapp-commerce",
+    "pwa",
+    "india"
+  ],
+  "last_updated": "2026-05-21T21:19:53.601Z"
+}
